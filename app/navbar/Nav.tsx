@@ -1,14 +1,15 @@
 import React from 'react'
 import { IoIosArrowDown } from "react-icons/io";
 import { IoIosPlayCircle } from "react-icons/io";
+import Image from 'next/image';
 
 
 function Nav() {
   return (
     <div>
-      <div className='bg-white fixed shadow-md h-18 top-0 left-0 w-full z-10 p-6 flex justify-between backdrop-blur-md'>
+      <div className='bg-white fixed shadow-md bg-transparent h-18 top-0 left-0 w-full z-10 p-6 flex justify-between backdrop-blur-md'>
         <div>
-
+          <Image src="/logo-cowry.png" alt="logo" width={200} height={150} className='-mt-1' />
         </div>
         <div className='flex gap-8'>
             <div>
